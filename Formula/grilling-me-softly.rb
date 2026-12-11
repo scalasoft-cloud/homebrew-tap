@@ -18,7 +18,7 @@ class GrillingMeSoftly < Formula
     }.each do |name, file|
       (bin/name).write <<~SH
         #!/bin/bash
-        exec "#{Formula["node"].opt_bin}/node" "#{libexec}/src/#{file}" "$@"
+        exec "#{formula_opt_bin("node")}/node" "#{libexec}/src/#{file}" "$@"
       SH
     end
   end
