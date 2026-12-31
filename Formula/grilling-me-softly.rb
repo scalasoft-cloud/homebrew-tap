@@ -1,8 +1,8 @@
 class GrillingMeSoftly < Formula
   desc "Share a Claude Code grilling session with colleagues, live"
   homepage "https://github.com/scalasoft-cloud/grilling-me-softly"
-  url "https://github.com/scalasoft-cloud/grilling-me-softly/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "2f57b5b2d0848436c82cb4fde9920eee4f465a98019890f377c1c611792354fa"
+  url "https://github.com/scalasoft-cloud/grilling-me-softly/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "24d0e150611a3c7b420c7d18b3677cd5cf05d6ee2b0ce4d270747d020da5a62c"
   license "MIT"
   head "https://github.com/scalasoft-cloud/grilling-me-softly.git", branch: "main"
 
